@@ -1,0 +1,19 @@
+{
+  "_note": "Điểm isgen.ai thật do người dùng kiểm tra. Thêm mẫu mới sau mỗi lần kiểm tra. flagged = đoạn isgen tô màu (nếu người dùng gửi).",
+  "r1-P2.txt": {"isgen": 31, "kind": "Claude, giọng sinh viên"},
+  "r1-P3.txt": {"isgen": 0, "kind": "Người viết: giáo trình PSY103 (2020)"},
+  "r1-P4.txt": {"isgen": 0, "kind": "Claude, lối giáo trình"},
+  "r1-P5.txt": {"isgen": 34, "kind": "Claude diễn đạt lại P3 giọng mượt",
+    "flagged": ["Ngày nay, giới nghiên cứu nhìn nhận quá trình con người học nói khá giống với cách một phản xạ có điều kiện được hình thành. Tiếng nói không có sẵn từ lúc sinh ra; trẻ chỉ có được nó nhờ tiếp xúc và học hỏi từ người lớn. Bằng chứng rõ nhất đến từ những đứa trẻ bị bỏ rơi hoặc lạc vào rừng và được bầy sói nuôi lớn: các em hoàn toàn không biết nói, cũng chẳng hiểu gì về xã hội loài người. Những phản xạ đầu tiên làm nền cho tiếng nói xuất hiện vào mấy tháng cuối của năm đầu đời"]},
+  "r3-02-co-so-ly-luan-p1.txt": {"isgen": 0, "kind": "Claude, lối giáo trình, lý thuyết"},
+  "r3-02-co-so-ly-luan-p2.txt": {"isgen": 0, "kind": "Claude, lối giáo trình, lý thuyết"},
+  "r3-03-giai-doan-0-6-thang.txt": {"isgen": 16, "kind": "Claude, lối giáo trình, có đoạn khuyên bảo"},
+  "r3-04-giai-doan-6-12-thang.txt": {"isgen": 0, "kind": "Claude, lối giáo trình, khuyên bảo dùng 'có thể'"},
+  "r3-05-giai-doan-1-3-tuoi.txt": {"isgen": 20, "kind": "Claude, lối giáo trình, khuyên bảo dùng 'nên ... thay cho'",
+    "flagged": ["Người lớn nên hỏi trẻ bằng câu hỏi lựa chọn như \"con uống sữa hay uống nước?\" thay cho câu hỏi có hoặc không, để trẻ có cơ hội sử dụng từ. Khi đọc sách cho trẻ, người lớn dừng lại hỏi \"con gì đây?\", \"con mèo đang làm gì?\" rồi mở rộng câu trả lời của trẻ, đây là phương pháp đọc sách đối thoại. Trong thí nghiệm đầu tiên với trẻ 21–35 tháng tuổi, sau một tháng, nhóm trẻ được đọc sách theo phương pháp này vượt nhóm đọc sách thông thường vài tháng về tuổi ngôn ngữ (Whitehurst và cộng sự, 1988). Tổ chức Y tế Thế giới khuyến nghị trẻ dưới 2 tuổi không nên xem màn hình, trẻ 2–4 tuổi xem không quá 1 giờ mỗi ngày (World Health Organization, 2019). e) Dấu hiệu cần lưu ý Theo Filipek và cộng sự (2000), cần đặc biệt chú ý các trường hợp trẻ 16 tháng tuổi chưa nói được từ nào, trẻ 24 tháng tuổi chưa tự ghép được câu hai từ (không tính trường hợp nhắc lại lời người khác), hoặc trẻ mất đi những từ, những kỹ năng giao tiếp đã có ở"]},
+  "r3-06-giai-doan-3-6-tuoi.txt": {"isgen": 12, "kind": "Claude, lối giáo trình, khuyên bảo 'nên ... thay cho'",
+    "flagged": ["d) Biện pháp hỗ trợ Người lớn nên dùng câu hỏi mở thay cho câu hỏi có hoặc không, ví dụ thay câu \"hôm nay đi học vui không?\" bằng câu \"con kể mẹ nghe hôm nay con chơi gì với bạn\". Sau khi đọc truyện, người lớn hỏi trẻ \"rồi sao nữa?\", \"nếu là con thì con làm gì?\". Đồng dao, câu đố, trò chơi tìm tiếng cùng vần (\"mèo, kéo, còn tiếng nào nữa?\") giúp rèn luyện nhận thức âm vị mà không cần dạy chữ sớm"]},
+  "r3-07-giai-phap-ho-tro.txt": {"isgen": 17, "kind": "Claude, lối giáo trình, tóm tắt nghiên cứu",
+    "flagged": ["2.3. Một số vấn đề thực tế và giải pháp hỗ trợ 2.3.1. Hạn chế màn hình, tăng cường trò chuyện trực tiếp Hiện nay ở nhiều gia đình điện thoại được dùng để trông trẻ, cho trẻ xem để trẻ chịu ăn, chịu ngồi yên. Một phân tích tổng hợp 42 nghiên cứu cho thấy trẻ sử dụng màn hình càng nhiều thì kỹ năng ngôn ngữ càng kém, riêng trường hợp có người lớn xem cùng và trò chuyện với trẻ về nội dung thì kết quả tốt hơn (Madigan và cộng sự, 2020). Tivi bật làm nền trong lúc sinh hoạt cũng có hại, khi tivi bật cha mẹ nói chuyện với con ít hơn hẳn (Kirkorian và cộng sự, 2009)."]},
+  "r3-08-ket-luan-de-xuat.txt": {"isgen": 49, "kind": "Claude, lối giáo trình, kết luận + đề xuất"}
+}
